@@ -1,0 +1,9 @@
+outs:
+- md5: 9d21bebf2d9757594ebe20ffe2946c58.dir
+  size: 103848871
+  nfiles: 788
+  hash: md5
+  path: data
+meta:
+  version: v0.1
+  date : 06/11/2025

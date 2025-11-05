@@ -1,0 +1,9 @@
+outs:
+- md5: 6ba600952dacecc7af05eefa1efd397f.dir
+  size: 53479
+  nfiles: 6
+  hash: md5
+  path: Dataload
+meta:
+  version: v0.1
+  date : 06/11/2025

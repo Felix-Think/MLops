@@ -1,0 +1,9 @@
+outs:
+- md5: e569cd334f9aa15023bfda980bb82331
+  size: 28886
+  isexec: true
+  hash: md5
+  path: single_mask.py
+meta:
+  version: v0.1
+  date: 06/11/2025
